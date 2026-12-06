@@ -18,6 +18,9 @@ export function EventHero() {
         <h1 className="font-heading text-5xl leading-tight font-semibold text-balance text-foreground md:text-7xl">
           Cartoon Drawing Event <span className="text-primary">for Children</span>
         </h1>
+        <p className="-mt-6 font-heading text-xl font-medium text-primary md:text-2xl">
+          Registration link comes via WhatsApp
+        </p>
         <p className="max-w-2xl text-lg leading-relaxed text-pretty text-muted-foreground">
           Bring your little ones for an afternoon of games together, a small cooking contest, and a
           drawing contest where every child draws their favourite cartoon.
