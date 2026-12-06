@@ -5,7 +5,7 @@ const details = [
   { icon: CalendarDays, label: 'Date', value: '15 Jan' },
   { icon: Clock, label: 'Time', value: '4 PM' },
   { icon: MapPin, label: 'Place', value: 'Switch Gardens' },
-  { icon: Users, label: 'Who', value: 'Children aged 1–12' },
+  { icon: Users, label: 'Children', value: 'Ages 1–12' },
 ]
 
 export function EventHero() {
