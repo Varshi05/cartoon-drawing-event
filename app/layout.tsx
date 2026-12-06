@@ -7,9 +7,9 @@ const fredoka = Fredoka({ subsets: ['latin'], variable: '--font-fredoka' })
 const nunito = Nunito({ subsets: ['latin'], variable: '--font-nunito' })
 
 export const metadata: Metadata = {
-  title: 'Cartoon Drawing Event for Children | 15 Jan, 4 PM, Switch Gardens',
+  title: 'Cartoon Drawing Event for Children | 15 Jan, 4 PM, RMC Glow Garden',
   description:
-    'A cartoon drawing event for children aged 1–12 and their parents at Switch Gardens on 15 Jan at 4 PM. Games, a small cooking contest, a drawing contest, prizes and participation certificates.',
+    'A cartoon drawing event for children aged 1–12 and their parents at RMC Glow Garden on 15 Jan at 4 PM. Games, a small cooking contest, a drawing contest, prizes and participation certificates.',
   generator: 'v0.app',
   icons: {
     icon: [
