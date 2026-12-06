@@ -4,7 +4,7 @@ import { CalendarDays, Clock, MapPin, Users } from 'lucide-react'
 const details = [
   { icon: CalendarDays, label: 'Date', value: '15 Jan' },
   { icon: Clock, label: 'Time', value: '4 PM' },
-  { icon: MapPin, label: 'Place', value: 'Switch Gardens' },
+  { icon: MapPin, label: 'Place', value: 'RMC Glow Garden' },
   { icon: Users, label: 'Children', value: 'Ages 1–12' },
 ]
 
